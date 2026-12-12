@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Реклама Meta для lmgift.ru: что держим и что не включаем</title>
+<style>
+:root {
+  --cream: #fbf7f0; --cream-deep: #f1e7d9; --paper: #fffdf9;
+  --ink: #2a170f; --ink-soft: #654f44; --line: #e4d6c4;
+  --cocoa: #4a210f; --cocoa-dark: #301208; --terracotta-dark: #91432d; --action: #b0563b;
+  --on-dark: #fbf1e4; --on-dark-soft: #e3cdb8; --tan: #d8b596;
+  --r-l: 28px; --r-m: 20px; --r-s: 12px;
+  --serif: Georgia, "Times New Roman", serif; --sans: Arial, "Helvetica Neue", sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 16px/1.5 var(--sans); }
+a { color: var(--terracotta-dark); }
+:focus-visible { outline: 3px solid var(--action); outline-offset: 2px; border-radius: 4px; }
+.wrap { width: min(1120px, 100% - 40px); margin: 0 auto; }
+
+.top { background: var(--cocoa); color: var(--on-dark); padding: 44px 0 40px; padding-top: max(44px, env(safe-area-inset-top)); }
+.top .brand { margin: 0 0 14px; color: var(--on-dark-soft); font-size: 14px; }
+.top h1 { font: 400 clamp(30px, 5vw, 52px)/1.1 var(--serif); margin: 0; max-width: 18em; letter-spacing: -0.01em; }
+.top .lede { margin: 18px 0 0; font-size: 18px; max-width: 46em; color: var(--on-dark); }
+.top .stamp { margin: 10px 0 0; font-size: 13px; color: var(--on-dark-soft); }
+
+.figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-l); margin-top: -1px; overflow: hidden; }
+.figure { padding: 22px 24px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-bottom: -1px; }
+.figure:last-child { border-right: 0; }
+.figure dt { font-size: 14px; color: var(--ink-soft); }
+.figure dd { margin: 6px 0 0; font: 400 34px/1.1 var(--serif); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.figure .note { display: block; margin-top: 6px; font: 14px/1.4 var(--sans); color: var(--ink-soft); white-space: normal; }
+
+.jump { display: flex; flex-wrap: wrap; gap: 10px; margin: 36px 0 8px; }
+.jump a { text-decoration: none; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 9px 16px; font-size: 15px; }
+.jump a.stop { background: var(--terracotta-dark); border-color: var(--terracotta-dark); color: var(--on-dark); }
+.jump b { font-variant-numeric: tabular-nums; }
+
+section.block { margin: 56px 0; }
+h2 { font: 400 clamp(26px, 3.6vw, 36px)/1.15 var(--serif); margin: 0; }
+.block-sub { margin: 8px 0 0; color: var(--ink-soft); max-width: 44em; }
+
+.group { margin-top: 30px; padding: 26px; border-radius: var(--r-l); background: var(--cream-deep); }
+.group h3 { font: 400 26px/1.2 var(--serif); margin: 0; }
+.group h3 .count { color: var(--ink-soft); font-size: 20px; }
+.group > p { margin: 6px 0 0; color: var(--ink-soft); }
+.group.stop { background: var(--paper); border: 2px solid var(--terracotta-dark); }
+.group.stop h3 { color: var(--terracotta-dark); }
+.ads { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr)); gap: 14px; margin-top: 20px; }
+
+.ad { display: grid; grid-template-columns: 92px 1fr; gap: 18px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-m); padding: 16px; position: relative; }
+.frame { background: var(--cocoa-dark); border-radius: var(--r-s); padding: 4px; align-self: start; }
+.frame img { display: block; width: 84px; height: 149px; object-fit: cover; border-radius: 9px; background: var(--cocoa); }
+.group.stop .frame img { filter: grayscale(0.75); opacity: 0.8; }
+.ad h4 { font: 700 17px/1.3 var(--sans); margin: 0; padding-right: 4px; }
+.ad .meta { margin: 4px 0 0; font-size: 13px; color: var(--ink-soft); }
+.ad .reason { margin: 10px 0 0; font-size: 15px; }
+.pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.pill { font-size: 13px; line-height: 1; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-soft); background: var(--cream); }
+.pill.on { background: var(--cocoa); border-color: var(--cocoa); color: var(--on-dark); }
+.pill.stamp { background: var(--terracotta-dark); border-color: var(--terracotta-dark); color: var(--on-dark); font-weight: 700; }
+.pill.err { border-color: var(--terracotta-dark); color: var(--terracotta-dark); background: var(--paper); }
+.nums { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px 14px; margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--line); }
+.nums dt { font-size: 12px; color: var(--ink-soft); line-height: 1.3; }
+.nums dd { margin: 2px 0 0; font-size: 17px; font-variant-numeric: tabular-nums; }
+
+.camps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 14px; margin-top: 22px; }
+.camp { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-m); padding: 20px; }
+.camp h3 { font: 400 21px/1.25 var(--serif); margin: 0; }
+.camp .about { margin: 6px 0 0; font-size: 14px; color: var(--ink-soft); }
+
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; margin-top: 22px; }
+.chart-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-m); padding: 20px; min-width: 0; }
+.chart-card h3 { font: 400 21px/1.25 var(--serif); margin: 0; }
+.chart-card > p { margin: 6px 0 0; font-size: 14px; color: var(--ink-soft); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; font-size: 13px; color: var(--ink-soft); }
+.legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.chart { position: relative; margin-top: 10px; min-height: 230px; }
+.chart svg { display: block; overflow: visible; }
+.chart text { font: 12px var(--sans); fill: var(--ink-soft); }
+.chart .val { fill: var(--ink); }
+.chart .grid line { stroke: var(--line); }
+.tip { position: absolute; z-index: 2; pointer-events: none; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-s); box-shadow: 0 8px 24px rgba(48, 18, 8, 0.14); padding: 10px 12px; font-size: 13px; min-width: 180px; max-width: 280px; }
+.tip b { display: block; margin-bottom: 4px; }
+.tip span { display: block; color: var(--ink-soft); }
+
+.history { list-style: none; margin: 22px 0 0; padding: 0; border-left: 2px solid var(--line); }
+.history li { position: relative; padding: 0 0 22px 24px; }
+.history li::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--cocoa); }
+.history time { display: block; font-size: 13px; color: var(--ink-soft); }
+.history p { margin: 2px 0 0; max-width: 46em; }
+.history .res { color: var(--ink-soft); font-size: 15px; }
+
+details.defs { margin: 56px 0 24px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-m); padding: 18px 22px; }
+details.defs summary { cursor: pointer; font-weight: 700; }
+details.defs dl { display: grid; grid-template-columns: minmax(150px, max-content) 1fr; gap: 8px 18px; margin: 16px 0 0; font-size: 15px; }
+details.defs dt { font-weight: 700; }
+details.defs dd { margin: 0; color: var(--ink-soft); }
+footer { padding: 24px 0 48px; padding-bottom: max(48px, env(safe-area-inset-bottom)); color: var(--ink-soft); font-size: 13px; }
+
+@media (max-width: 620px) {
+  .wrap { width: calc(100% - 28px); }
+  .top { padding: 32px 0 30px; }
+  .top .lede { font-size: 16px; }
+  .figure { padding: 18px; border-right: 0; }
+  .figure dd { font-size: 30px; }
+  .group { padding: 18px 14px; border-radius: 22px; }
+  .ad { grid-template-columns: 70px 1fr; gap: 12px; padding: 12px; border-radius: 16px; }
+  .frame img { width: 62px; height: 110px; }
+  .nums { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; }
+  details.defs dl { grid-template-columns: 1fr; gap: 2px; }
+  details.defs dd { margin-bottom: 8px; }
+}
+@media print { .jump { display: none; } .top { background: none; color: var(--ink); } .top .lede, .top .brand, .top .stamp { color: var(--ink); } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="brand">Живые Воспоминания, lmgift.ru</p>
+    <h1>Реклама Meta: что держим и что не включаем</h1>
+    <p class="lede" id="lede"></p>
+    <p class="stamp" id="stamp"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <dl class="figures" id="figures" aria-label="Итоги рекламы"></dl>
+  <nav class="jump" id="jump" aria-label="Разделы"></nav>
+
+  <section class="block" id="ads">
+    <h2>Объявления</h2>
+    <p class="block-sub">Каждое объявление с кадром ролика и решением. Сверху то, что держим, внизу то, что включать не нужно.</p>
+    <div id="groups"></div>
+  </section>
+
+  <section class="block" id="campaigns">
+    <h2>Кампании</h2>
+    <p class="block-sub">Названия как в Ads Manager. Статус показывает, крутится ли реклама прямо сейчас.</p>
+    <div class="camps" id="camps"></div>
+  </section>
+
+  <section class="block" id="charts">
+    <h2>Деньги и площадки</h2>
+    <div class="charts">
+      <div class="chart-card">
+        <h3>Расход по дням</h3>
+        <p>Дни по времени рекламного кабинета: Тихоокеанское, на 16 часов позже Сикихора. Нажмите на столбец, чтобы увидеть день.</p>
+        <div class="legend" id="daily-legend"></div>
+        <div class="chart" id="daily-chart"></div>
+      </div>
+      <div class="chart-card">
+        <h3>Цена заявки по площадкам</h3>
+        <p>Первая сайтовая кампания. Из-за дорогой ленты во второй оставлены только Reels и Stories.</p>
+        <div class="chart" id="place-chart"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="history-block">
+    <h2>Хронология решений</h2>
+    <ol class="history" id="history"></ol>
+  </section>
+
+  <details class="defs">
+    <summary>Что значат цифры</summary>
+    <dl>
+      <dt>Заявка на сайте</dt><dd>Событие Lead пикселя Meta: сервер lmgift.ru принял заявку.</dd>
+      <dt>Лид в Direct</dt><dd>Человек нажал кнопку в автоответе «Кому подарок» или ответил своими словами. Считает Meta.</dd>
+      <dt>Разговорились</dt><dd>Человек написал в переписке 3 сообщения и больше. Каждый лид сопоставлен с перепиской в CRM по точному времени.</dd>
+      <dt>Цена живой переписки</dt><dd>Расход объявления, делённый на число тех, кто разговорился.</dd>
+      <dt>Оплаты</dt><dd>Для Direct — оплаченные заказы в CRM у тех, кто пришёл с объявления. Для сайта — оплаты, которые CRM передала в Meta.</dd>
+      <dt>CTR</dt><dd>Доля показов, после которых нажали на ссылку или кнопку.</dd>
+    </dl>
+  </details>
+</main>
+<footer class="wrap" id="footer"></footer>
+
+<script id="data" type="application/json">{"updated": "12 декабря 2026, 23:08 по Сикихору", "ads": [{"ad_id": "52556562237774", "ad": "Видео 45 с с отзывами — тексты из Директа", "campaign": "RU Европа — Живой альбом (лиды lmgift.ru)", "goal": "Заявки на сайте", "launched": "2026-12-05", "status": "Работает", "verdict": "Оставить", "reason": "Основной источник заявок с сайта. Лента Instagram у неё втрое дороже Stories и Reels.", "spend": 280.11, "impressions": 498737.0, "link_clicks": 5489.0, "ctr": 1.1, "results": 50.0, "result_label": "заявки на сайте", "cost_per_result": 5.6, "live_chats": null, "sent_photos": null, "cost_per_live_chat": null, "paid": 2.0, "paid_source": "пиксель Meta", "revenue_rub": null, "thumb": "thumbs/52556562237774.jpg"}, {"ad_id": "52557324587374", "ad": "Direct 4 — Что подарить маме на день рождения", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "goal": "Переписки в Direct", "launched": "2026-12-07", "status": "Работает", "verdict": "Оставить", "reason": "Самая дешёвая живая переписка из всех объявлений Direct. Оплат пока нет.", "spend": 12.95, "impressions": 25237.0, "link_clicks": 240.0, "ctr": 0.95, "results": 28.0, "result_label": "лиды в Direct", "cost_per_result": 0.46, "live_chats": 12, "sent_photos": 0, "cost_per_live_chat": 1.08, "paid": 0, "paid_source": "CRM", "revenue_rub": 0, "thumb": "thumbs/52557324587374.jpg"}, {"ad_id": "52557324588574", "ad": "Direct 5 — Как удивить родных одним видео", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "goal": "Переписки в Direct", "launched": "2026-12-07", "status": "Работает", "verdict": "Оставить", "reason": "Недорогая живая переписка и самая крупная оплата из Direct.", "spend": 12.71, "impressions": 25082.0, "link_clicks": 188.0, "ctr": 0.75, "results": 15.0, "result_label": "лиды в Direct", "cost_per_result": 0.85, "live_chats": 7, "sent_photos": 1, "cost_per_live_chat": 1.82, "paid": 1, "paid_source": "CRM", "revenue_rub": 7500, "thumb": "thumbs/52557324588574.jpg"}, {"ad_id": "52557318584974", "ad": "Direct 1 — Ищете уникальный подарок", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "goal": "Переписки в Direct", "launched": "2026-12-07", "status": "Работает", "verdict": "Оставить", "reason": "Недорогая живая переписка и одна оплата.", "spend": 12.7, "impressions": 27880.0, "link_clicks": 157.0, "ctr": 0.56, "results": 19.0, "result_label": "лиды в Direct", "cost_per_result": 0.67, "live_chats": 9, "sent_photos": 1, "cost_per_live_chat": 1.41, "paid": 1, "paid_source": "CRM", "revenue_rub": 800, "thumb": "thumbs/52557318584974.jpg"}, {"ad_id": "52558951072774", "ad": "Сайт 20 с №3 — Ищете уникальный подарок", "campaign": "RU Сайт — 3 видео 20с (гарантия возврата)", "goal": "Заявки на сайте", "launched": "2026-12-12", "status": "Работает", "verdict": "Новое", "reason": "Запущено 12.12 вечером, первые показы. Решать по цене заявки через 3–4 дня.", "spend": 0.0, "impressions": 0.0, "link_clicks": 0.0, "ctr": null, "results": 0.0, "result_label": "", "cost_per_result": null, "live_chats": null, "sent_photos": null, "cost_per_live_chat": null, "paid": 0.0, "paid_source": "пиксель Meta", "revenue_rub": null, "thumb": "thumbs/52558951072774.jpg"}, {"ad_id": "52558951008774", "ad": "Сайт 20 с №2 — Что подарить бабушке на ДР", "campaign": "RU Сайт — 3 видео 20с (гарантия возврата)", "goal": "Заявки на сайте", "launched": "2026-12-12", "status": "Работает", "verdict": "Новое", "reason": "Запущено 12.12 вечером, первые показы. Решать по цене заявки через 3–4 дня.", "spend": 0.0, "impressions": 0.0, "link_clicks": 0.0, "ctr": null, "results": 0.0, "result_label": "", "cost_per_result": null, "live_chats": null, "sent_photos": null, "cost_per_live_chat": null, "paid": 0.0, "paid_source": "пиксель Meta", "revenue_rub": null, "thumb": "thumbs/52558951008774.jpg"}, {"ad_id": "52558950949174", "ad": "Сайт 20 с №1 — Что подарить маме на ДР", "campaign": "RU Сайт — 3 видео 20с (гарантия возврата)", "goal": "Заявки на сайте", "launched": "2026-12-12", "status": "Работает", "verdict": "Новое", "reason": "Запущено 12.12 вечером, первые показы. Решать по цене заявки через 3–4 дня.", "spend": 0.0, "impressions": 0.0, "link_clicks": 0.0, "ctr": null, "results": 0.0, "result_label": "", "cost_per_result": null, "live_chats": null, "sent_photos": null, "cost_per_live_chat": null, "paid": 0.0, "paid_source": "пиксель Meta", "revenue_rub": null, "thumb": "thumbs/52558950949174.jpg"}, {"ad_id": "52557324586774", "ad": "Direct 2 — Такого подарка бабушка не ожидала", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "goal": "Переписки в Direct", "launched": "2026-12-07", "status": "Работает", "verdict": "Середина", "reason": "CTR высокий из-за случайных нажатий в Stories: из 551 клика написали 13.", "spend": 13.48, "impressions": 24734.0, "link_clicks": 600.0, "ctr": 2.43, "results": 15.0, "result_label": "лиды в Direct", "cost_per_result": 0.9, "live_chats": 6, "sent_photos": 1, "cost_per_live_chat": 2.25, "paid": 0, "paid_source": "CRM", "revenue_rub": 0, "thumb": "thumbs/52557324586774.jpg"}, {"ad_id": "52557324586574", "ad": "Direct 3 — Что подарить бабушке на др", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "goal": "Переписки в Direct", "launched": "2026-12-07", "status": "Работает", "verdict": "Середина", "reason": "Живая переписка дороже, чем у лучших, оплат нет.", "spend": 13.01, "impressions": 26398.0, "link_clicks": 289.0, "ctr": 1.09, "results": 20.0, "result_label": "лиды в Direct", "cost_per_result": 0.65, "live_chats": 5, "sent_photos": 1, "cost_per_live_chat": 2.6, "paid": 0, "paid_source": "CRM", "revenue_rub": 0, "thumb": "thumbs/52557324586574.jpg"}, {"ad_id": "52557324587774", "ad": "Direct 6 — Лучший подарок бабушке на юбилей", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "goal": "Переписки в Direct", "launched": "2026-12-07", "status": "Выключено", "verdict": "Не включать", "reason": "Выключено 12.12. Самая дорогая живая переписка: из 10 лидов разговорились двое.", "spend": 12.42, "impressions": 26342.0, "link_clicks": 238.0, "ctr": 0.9, "results": 11.0, "result_label": "лиды в Direct", "cost_per_result": 1.13, "live_chats": 2, "sent_photos": 0, "cost_per_live_chat": 6.21, "paid": 0, "paid_source": "CRM", "revenue_rub": 0, "thumb": "thumbs/52557324587774.jpg"}, {"ad_id": "52557324586974", "ad": "Direct 7 — Как довести маму до слёз счастья", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "goal": "Переписки в Direct", "launched": "2026-12-07", "status": "Выключено", "verdict": "Не включать", "reason": "Выключено 12.12. Самый дорогой лид в Direct, а высокий CTR дают случайные нажатия.", "spend": 12.3, "impressions": 21801.0, "link_clicks": 438.0, "ctr": 2.01, "results": 7.0, "result_label": "лиды в Direct", "cost_per_result": 1.76, "live_chats": 4, "sent_photos": 0, "cost_per_live_chat": 3.08, "paid": 0, "paid_source": "CRM", "revenue_rub": 0, "thumb": "thumbs/52557324586974.jpg"}, {"ad_id": "52557328766774", "ad": "Direct 8 — Вернули маму в молодость (v2)", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "goal": "Переписки в Direct", "launched": "2026-12-07", "status": "Ошибка Meta", "verdict": "Не включать", "reason": "Та же ошибка ссылки, что у первой версии. Не показывалось.", "spend": 0.0, "impressions": 0.0, "link_clicks": 0.0, "ctr": null, "results": 0.0, "result_label": "", "cost_per_result": null, "live_chats": null, "sent_photos": null, "cost_per_live_chat": null, "paid": null, "paid_source": null, "revenue_rub": null, "thumb": "thumbs/52557328766774.jpg"}, {"ad_id": "52557324587974", "ad": "Direct 8 — Вернули маму в молодость", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "goal": "Переписки в Direct", "launched": "2026-12-07", "status": "Ошибка Meta", "verdict": "Не включать", "reason": "Meta отклонила ссылку (messenger_doc), объявление не показывалось. Включать бесполезно, только пересоздать.", "spend": 0.0, "impressions": 0.0, "link_clicks": 0.0, "ctr": null, "results": 0.0, "result_label": "", "cost_per_result": null, "live_chats": null, "sent_photos": null, "cost_per_live_chat": null, "paid": null, "paid_source": null, "revenue_rub": null, "thumb": "thumbs/52557324587974.jpg"}], "campaigns": [{"campaign_id": "52558950611574", "campaign": "RU Сайт — 3 видео 20с (гарантия возврата)", "full_name": "RU Сайт — 3 видео 20с (гарантия возврата)", "about": "Вторая сайтовая: 3 видео по 20 с, только Reels и Stories, женщины 25–64, тексты первой сайтовой.", "goal": "Заявки на сайте", "budget": "$5 в день на группу", "launched": "2026-12-12", "status": "Работает", "ads": 3, "ads_running": 3, "spend": 0, "results": 0, "cost_per_result": null}, {"campaign_id": "52557318584774", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "full_name": "RU Европа — Живой альбом (переписки Instagram)", "about": "Тест 8 видео на переписки в Direct, по группе на видео.", "goal": "Переписки в Direct", "budget": "$3 в день на группу, до 14.12 22:43", "launched": "2026-12-07", "status": "Работает", "ads": 9, "ads_running": 5, "spend": 89.57, "results": 115.0, "cost_per_result": 0.78}, {"campaign_id": "52556562237374", "campaign": "RU Европа — Живой альбом (лиды lmgift.ru)", "full_name": "RU Европа — Живой альбом (лиды lmgift.ru)", "about": "Первая сайтовая: одно видео 45 с с отзывами, все площадки, женщины 25–55.", "goal": "Заявки на сайте", "budget": "$50 в день на кампанию", "launched": "2026-12-05", "status": "Работает", "ads": 1, "ads_running": 1, "spend": 280.11, "results": 50.0, "cost_per_result": 5.6}], "daily": [{"date": "2026-12-04", "campaign": "RU Европа — Живой альбом (лиды lmgift.ru)", "spend": 12.38, "results": 5.0}, {"date": "2026-12-05", "campaign": "RU Европа — Живой альбом (лиды lmgift.ru)", "spend": 11.79, "results": 1.0}, {"date": "2026-12-06", "campaign": "RU Европа — Живой альбом (лиды lmgift.ru)", "spend": 17.38, "results": 4.0}, {"date": "2026-12-07", "campaign": "RU Европа — Живой альбом (лиды lmgift.ru)", "spend": 32.32, "results": 5.0}, {"date": "2026-12-07", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "spend": 15.27, "results": 25.0}, {"date": "2026-12-08", "campaign": "RU Европа — Живой альбом (лиды lmgift.ru)", "spend": 32.64, "results": 5.0}, {"date": "2026-12-08", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "spend": 18.81, "results": 30.0}, {"date": "2026-12-09", "campaign": "RU Европа — Живой альбом (лиды lmgift.ru)", "spend": 37.82, "results": 9.0}, {"date": "2026-12-09", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "spend": 15.04, "results": 11.0}, {"date": "2026-12-10", "campaign": "RU Европа — Живой альбом (лиды lmgift.ru)", "spend": 58.1, "results": 15.0}, {"date": "2026-12-10", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "spend": 14.32, "results": 17.0}, {"date": "2026-12-11", "campaign": "RU Европа — Живой альбом (лиды lmgift.ru)", "spend": 57.35, "results": 5.0}, {"date": "2026-12-11", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "spend": 17.38, "results": 23.0}, {"date": "2026-12-12", "campaign": "RU Европа — Живой альбом (лиды lmgift.ru)", "spend": 20.33, "results": 1.0}, {"date": "2026-12-12", "campaign": "RU Европа — Живой альбом (переписки Instagram)", "spend": 8.75, "results": 9.0}], "placements": [{"placement": "Instagram Reels", "spend": 110.09, "leads": 19.0, "link_clicks": 1728.0, "cost_per_lead": 5.79}, {"placement": "Instagram Stories", "spend": 94.9, "leads": 25.0, "link_clicks": 1888.0, "cost_per_lead": 3.8}, {"placement": "Лента Instagram", "spend": 63.08, "leads": 4.0, "link_clicks": 1605.0, "cost_per_lead": 15.77}, {"placement": "Facebook Reels", "spend": 6.14, "leads": 2.0, "link_clicks": 51.0, "cost_per_lead": 3.07}, {"placement": "Лента Facebook", "spend": 3.52, "leads": 0.0, "link_clicks": 63.0, "cost_per_lead": null}, {"placement": "Threads", "spend": 1.18, "leads": 0.0, "link_clicks": 46.0, "cost_per_lead": null}], "timeline": [{"date": "2026-12-12", "market": "Россия", "event": "Запущена вторая сайтовая кампания: 3 видео по 20 с, $5 в день на каждое, только Reels и Stories, женщины 25–64", "result": "Объявления на проверке Meta"}, {"date": "2026-12-12", "market": "Россия", "event": "Выключены Direct 6 и Direct 7", "result": "Самые дорогие живые переписки"}, {"date": "2026-12-12", "market": "Россия", "event": "Каждый лид Direct сверен с перепиской и оплатами в CRM (110 из 111)", "result": "2 оплаты: Direct 5 на 7 500 ₽ и Direct 1 на 800 ₽"}, {"date": "2026-12-08", "market": "Россия", "event": "В Direct поставлен шаблон «Кому подарок — кнопка или текст»", "result": "Человек может ответить кнопкой или своими словами"}, {"date": "2026-12-07", "market": "Россия", "event": "Запущен тест 8 видео на переписки в Direct, по $3 в день на видео до 14.12", "result": "Direct 8 (две версии) Meta не пропустила из-за ссылки"}, {"date": "2026-12-06", "market": "Россия", "event": "С 06.12 по 12.12 кампании на ночь выключались и утром включались правилом", "result": "По просьбе владельца"}, {"date": "2026-12-06", "market": "Россия", "event": "Бюджет $50 в день. Смена кнопки на «Learn more» обнулила лайки поста, вернули старый пост и «See details»", "result": "Вывод: креатив проверять новым объявлением, а не правкой работающего"}, {"date": "2026-12-05", "market": "Россия", "event": "Запущена первая сайтовая кампания lmgift.ru, $10 в день, тексты из РСЯ", "result": "В тот же день первая заявка, бюджет поднят до $20"}]}</script>
+<script>
+(function () {
+  var D = JSON.parse(document.getElementById('data').textContent);
+  var M = ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'];
+  var MF = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+  function none(v) { return v === null || v === undefined || v === ''; }
+  function grp(n, digits) { return Number(n).toLocaleString('ru-RU', { minimumFractionDigits: digits, maximumFractionDigits: digits }); }
+  var f = {
+    int: function (v) { return none(v) ? '—' : grp(v, 0); },
+    usd: function (v) { return none(v) ? '—' : '$' + grp(v, 2); },
+    rub: function (v) { return none(v) ? '—' : grp(v, 0) + ' ₽'; },
+    pct: function (v) { return none(v) ? '—' : grp(v, 2) + ' %'; },
+    day: function (s) { var p = String(s).split('-'); return (+p[2]) + ' ' + M[+p[1] - 1]; },
+    date: function (s) { var p = String(s).split('-'); return (+p[2]) + ' ' + MF[+p[1] - 1] + ' ' + p[0]; }
+  };
+  function plural(n, one, few, many) { var a = Math.abs(n) % 100, b = a % 10; if (a > 10 && a < 20) return many; if (b > 1 && b < 5) return few; if (b === 1) return one; return many; }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+  function sum(rows, k) { return rows.reduce(function (s, r) { return s + (+r[k] || 0); }, 0); }
+
+  var ads = D.ads, camps = D.campaigns;
+  var running = ads.filter(function (r) { return r.status === 'Работает'; }).length;
+  var dont = ads.filter(function (r) { return r.verdict === 'Не включать'; }).length;
+  document.getElementById('lede').textContent = 'Сейчас ' + plural(running, 'работает', 'работают', 'работают') + ' ' + running + ' ' + plural(running, 'объявление', 'объявления', 'объявлений') + ' из ' + ads.length + '. Ещё ' + dont + ' ' + plural(dont, 'объявление', 'объявления', 'объявлений') + ' проверены и выключены: их не включаем.';
+  document.getElementById('stamp').textContent = 'Данные на ' + D.updated + '. Кабинет Live Memories USA, только реклама lmgift.ru.';
+
+  // Итоги
+  var site = ads.filter(function (r) { return r.goal === 'Заявки на сайте'; });
+  var direct = ads.filter(function (r) { return r.goal === 'Переписки в Direct'; });
+  var siteLeads = sum(site, 'results'), directLeads = sum(direct, 'results');
+  var figures = [
+    ['Потрачено на рекламу', f.usd(sum(ads, 'spend')), 'с 5 декабря 2026'],
+    ['Заявки на сайте', f.int(siteLeads), siteLeads ? f.usd(sum(site, 'spend') / siteLeads) + ' за заявку' : ''],
+    ['Лиды в Instagram Direct', f.int(directLeads), directLeads ? f.usd(sum(direct, 'spend') / directLeads) + ' за лид' : ''],
+    ['Оплаты из Direct по CRM', f.int(sum(direct, 'paid')), 'на ' + f.rub(sum(direct, 'revenue_rub')) + ', сверка 12 декабря']
+  ];
+  var fig = document.getElementById('figures');
+  figures.forEach(function (x) {
+    var d = el('div', 'figure'); d.appendChild(el('dt', '', x[0]));
+    var dd = el('dd', '', x[1]); if (x[2]) dd.appendChild(el('span', 'note', x[2]));
+    d.appendChild(dd); fig.appendChild(d);
+  });
+
+  // Объявления по решениям
+  var GROUPS = [
+    ['Оставить', 'keep', 'Держим', 'Работают и дают переписки или заявки дешевле остальных.'],
+    ['Новое', 'new', 'Новые', 'Запущены недавно, данных пока мало.'],
+    ['Середина', 'mid', 'Середина', 'Работают, но хуже лучших. Первые кандидаты на выключение.'],
+    ['Не включать', 'stop', 'Не включать', 'Проверены и не окупились или Meta их не пропускает. Включать заново не нужно.']
+  ];
+  var jump = document.getElementById('jump'), groups = document.getElementById('groups');
+  GROUPS.forEach(function (g) {
+    var rows = ads.filter(function (r) { return r.verdict === g[0]; }).sort(function (a, b) { return ((+b.spend || 0) - (+a.spend || 0)) || (a.ad < b.ad ? -1 : 1); });
+    if (!rows.length) return;
+    var a = el('a', g[1] === 'stop' ? 'stop' : ''); a.href = '#g-' + g[1];
+    a.appendChild(document.createTextNode(g[2] + ' ')); a.appendChild(el('b', '', String(rows.length))); jump.appendChild(a);
+    var sec = el('div', 'group ' + g[1]); sec.id = 'g-' + g[1];
+    var h = el('h3', '', g[2] + ' '); h.appendChild(el('span', 'count', String(rows.length))); sec.appendChild(h);
+    sec.appendChild(el('p', '', g[3]));
+    var list = el('div', 'ads');
+    rows.forEach(function (r) { list.appendChild(adCard(r, g[1])); });
+    sec.appendChild(list); groups.appendChild(sec);
+  });
+
+  function adCard(r, kind) {
+    var card = el('article', 'ad');
+    var fr = el('div', 'frame');
+    if (r.thumb) { var img = el('img'); img.src = r.thumb; img.alt = 'Кадр ролика «' + r.ad + '»'; img.loading = 'lazy'; img.width = 84; img.height = 149; fr.appendChild(img); }
+    card.appendChild(fr);
+    var b = el('div');
+    b.appendChild(el('h4', '', r.ad));
+    b.appendChild(el('p', 'meta', r.campaign + ', запуск ' + f.day(r.launched)));
+    var pills = el('div', 'pills');
+    if (kind === 'stop') pills.appendChild(el('span', 'pill stamp', 'Не включать'));
+    pills.appendChild(el('span', 'pill ' + (r.status === 'Работает' ? 'on' : r.status === 'Ошибка Meta' ? 'err' : ''), r.status));
+    b.appendChild(pills);
+    b.appendChild(el('p', 'reason', r.reason));
+    var nums = el('dl', 'nums');
+    function n(label, value) { var d = el('div'); d.appendChild(el('dt', '', label)); d.appendChild(el('dd', '', value)); nums.appendChild(d); }
+    var noData = !(+r.spend);
+    n('Потрачено', f.usd(r.spend));
+    if (r.goal === 'Заявки на сайте') {
+      n('Заявки на сайте', noData ? '—' : f.int(r.results));
+      n('Цена заявки', f.usd(r.cost_per_result));
+      n('CTR', f.pct(r.ctr));
+      n('Оплаты по пикселю', noData ? '—' : f.int(r.paid));
+    } else {
+      n('Лиды в Direct', noData ? '—' : f.int(r.results));
+      n('Цена лида', f.usd(r.cost_per_result));
+      n('Разговорились', f.int(r.live_chats));
+      n('Цена живой переписки', f.usd(r.cost_per_live_chat));
+      n('Прислали фото', f.int(r.sent_photos));
+      n('Оплаты по CRM', none(r.paid) ? '—' : f.int(r.paid) + (r.revenue_rub ? ', ' + f.rub(r.revenue_rub) : ''));
+      n('CTR', f.pct(r.ctr));
+    }
+    b.appendChild(nums);
+    card.appendChild(b);
+    return card;
+  }
+
+  // Кампании
+  var campBox = document.getElementById('camps');
+  camps.slice().sort(function (a, b) { return a.launched < b.launched ? 1 : -1; }).forEach(function (c) {
+    var card = el('article', 'camp');
+    card.appendChild(el('h3', '', c.campaign));
+    if (c.about) card.appendChild(el('p', 'about', c.about));
+    var pills = el('div', 'pills');
+    pills.appendChild(el('span', 'pill ' + (c.status === 'Работает' ? 'on' : ''), c.status));
+    pills.appendChild(el('span', 'pill', c.budget));
+    card.appendChild(pills);
+    var nums = el('dl', 'nums');
+    function n(label, value) { var d = el('div'); d.appendChild(el('dt', '', label)); d.appendChild(el('dd', '', value)); nums.appendChild(d); }
+    var noData = !(+c.spend);
+    n('Запуск', f.day(c.launched));
+    n('Потрачено', f.usd(c.spend));
+    n(c.goal === 'Заявки на сайте' ? 'Заявки на сайте' : 'Лиды в Direct', noData ? '—' : f.int(c.results));
+    n(c.goal === 'Заявки на сайте' ? 'Цена заявки' : 'Цена лида', f.usd(c.cost_per_result));
+    n('Объявлений в работе', c.ads_running + ' из ' + c.ads);
+    card.appendChild(nums);
+    campBox.appendChild(card);
+  });
+
+  // Хронология
+  var hist = document.getElementById('history');
+  D.timeline.forEach(function (t) {
+    var li = el('li'); var tm = el('time', '', f.date(t.date)); tm.dateTime = t.date;
+    li.appendChild(tm); li.appendChild(el('p', '', t.event)); li.appendChild(el('p', 'res', t.result)); hist.appendChild(li);
+  });
+  document.getElementById('footer').textContent = 'Цифры из Ads Manager и CRM на ' + D.updated + '. Решения и причины записаны по разборам рекламы. Страница обновляется по запросу.';
+
+  // Графики
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  function s(tag, attrs, parent) { var e = document.createElementNS(SVGNS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+  function niceMax(v) { if (v <= 0) return 1; var p = Math.pow(10, Math.floor(Math.log10(v))); var m = v / p; return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 5 ? 5 : 10) * p; }
+  var COLORS = ['#4a210f', '#b0563b', '#d8b596'];
+  function showTip(box, tip, x, y) {
+    tip.hidden = false;
+    var left = Math.min(Math.max(0, x + 12), Math.max(0, box.clientWidth - tip.offsetWidth));
+    tip.style.left = left + 'px'; tip.style.top = y + 'px';
+  }
+
+  function drawDaily() {
+    var box = document.getElementById('daily-chart'), leg = document.getElementById('daily-legend');
+    box.textContent = ''; leg.textContent = '';
+    var rows = D.daily;
+    var dates = Array.from(new Set(rows.map(function (r) { return r.date; }))).sort();
+    var names = Array.from(new Set(rows.map(function (r) { return r.campaign; })));
+    var by = {}; rows.forEach(function (r) { by[r.date + '|' + r.campaign] = r; });
+    names.forEach(function (c, i) { var sp = el('span'); var sw = el('i'); sw.style.background = COLORS[i % COLORS.length]; sp.appendChild(sw); sp.appendChild(document.createTextNode(c)); leg.appendChild(sp); });
+    var W = Math.max(280, box.clientWidth), H = 240, m = { t: 22, r: 4, b: 26, l: 40 };
+    var totals = dates.map(function (d) { return names.reduce(function (acc, c) { var r = by[d + '|' + c]; return acc + (r ? +r.spend : 0); }, 0); });
+    var ymax = niceMax(Math.max.apply(null, totals.concat([1])));
+    var step = (W - m.l - m.r) / dates.length, bw = Math.max(6, step * 0.7);
+    function y(v) { return H - m.b - (v / ymax) * (H - m.t - m.b); }
+    var svg = s('svg', { width: W, height: H, role: 'img', 'aria-label': 'Расход по дням по кампаниям' }, box);
+    var g = s('g', { class: 'grid' }, svg);
+    for (var i = 0; i <= 4; i++) { var v = ymax * i / 4; s('line', { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v) }, g); var t = s('text', { x: m.l - 6, y: y(v) + 4, 'text-anchor': 'end' }, svg); t.textContent = '$' + Math.round(v); }
+    var every = Math.ceil(dates.length * 44 / (W - m.l - m.r));
+    var tip = el('div', 'tip'); tip.hidden = true; box.appendChild(tip);
+    dates.forEach(function (d, i) {
+      var x = m.l + step * i + (step - bw) / 2, acc = 0;
+      names.forEach(function (c, ci) { var r = by[d + '|' + c]; var v = r ? +r.spend : 0; if (!v) return; s('rect', { x: x, width: bw, y: y(acc + v), height: Math.max(0, y(acc) - y(acc + v)), fill: COLORS[ci % COLORS.length] }, svg); acc += v; });
+      if (bw >= 26) { var tv = s('text', { x: x + bw / 2, y: y(totals[i]) - 5, 'text-anchor': 'middle', class: 'val' }, svg); tv.textContent = '$' + Math.round(totals[i]); }
+      if (i % every === 0) { var tx = s('text', { x: x + bw / 2, y: H - 8, 'text-anchor': 'middle' }, svg); tx.textContent = f.day(d); }
+      var hit = s('rect', { x: m.l + step * i, width: step, y: m.t, height: H - m.t - m.b, fill: 'transparent', tabindex: 0 }, svg);
+      function on(ev) {
+        tip.textContent = '';
+        tip.appendChild(el('b', '', f.date(d) + ': ' + f.usd(totals[i])));
+        names.forEach(function (c) { var r = by[d + '|' + c]; if (r) tip.appendChild(el('span', '', c + ': ' + f.usd(r.spend) + ', результатов ' + f.int(r.results))); });
+        var rect = box.getBoundingClientRect();
+        var px = ev && ev.clientX ? ev.clientX - rect.left : m.l + step * i;
+        showTip(box, tip, px, 6);
+      }
+      hit.addEventListener('pointerenter', on); hit.addEventListener('pointermove', on); hit.addEventListener('click', on); hit.addEventListener('focus', on);
+      hit.addEventListener('pointerleave', function () { tip.hidden = true; }); hit.addEventListener('blur', function () { tip.hidden = true; });
+    });
+  }
+
+  function drawPlaces() {
+    var box = document.getElementById('place-chart'); box.textContent = '';
+    var rows = D.placements.slice().sort(function (a, b) { return b.spend - a.spend; });
+    var W = Math.max(280, box.clientWidth), rowH = 44, H = rows.length * rowH;
+    var maxC = Math.max.apply(null, rows.map(function (r) { return +r.cost_per_lead || 0; }).concat([1]));
+    var room = Math.min(215, W * 0.6), scale = (W - room) / maxC;
+    var svg = s('svg', { width: W, height: H, role: 'img', 'aria-label': 'Цена заявки по площадкам первой сайтовой кампании' }, box);
+    var tip = el('div', 'tip'); tip.hidden = true; box.appendChild(tip);
+    rows.forEach(function (r, i) {
+      var g = s('g', { transform: 'translate(0,' + (i * rowH) + ')' }, svg);
+      var name = s('text', { x: 0, y: 13 }, g); name.textContent = r.placement;
+      var w = r.cost_per_lead ? Math.max(3, r.cost_per_lead * scale) : 0;
+      if (w) s('rect', { x: 0, y: 19, width: w, height: 15, rx: 3, fill: +r.cost_per_lead === maxC ? '#91432d' : '#4a210f' }, g);
+      var lab = s('text', { x: w ? w + 7 : 0, y: 31, class: 'val' }, g);
+      lab.textContent = r.cost_per_lead ? f.usd(r.cost_per_lead) + ' за заявку, заявок ' + f.int(r.leads) : 'заявок нет, потрачено ' + f.usd(r.spend);
+      var hit = s('rect', { x: 0, y: 0, width: W, height: rowH, fill: 'transparent', tabindex: 0 }, g);
+      function on(ev) {
+        tip.textContent = ''; tip.appendChild(el('b', '', r.placement));
+        tip.appendChild(el('span', '', 'Потрачено ' + f.usd(r.spend) + ', кликов ' + f.int(r.link_clicks) + ', заявок ' + f.int(r.leads)));
+        var rect = box.getBoundingClientRect();
+        showTip(box, tip, ev && ev.clientX ? ev.clientX - rect.left : 0, i * rowH + rowH);
+      }
+      hit.addEventListener('pointerenter', on); hit.addEventListener('pointermove', on); hit.addEventListener('click', on); hit.addEventListener('focus', on);
+      hit.addEventListener('pointerleave', function () { tip.hidden = true; }); hit.addEventListener('blur', function () { tip.hidden = true; });
+    });
+  }
+
+  function drawCharts() { drawDaily(); drawPlaces(); }
+  drawCharts();
+  var last = window.innerWidth, timer;
+  window.addEventListener('resize', function () { if (window.innerWidth === last) return; last = window.innerWidth; clearTimeout(timer); timer = setTimeout(drawCharts, 150); });
+})();
+</script>
+</body>
+</html>
